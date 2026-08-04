@@ -1,39 +1,26 @@
 import streamlit as st
 
-# 1. Page Configuration (Mobile Title and Favicon)
+# 1. Page Configuration
 st.set_page_config(
-    page_title="Happy Birthday! 🎉",
+    page_title="Happy Birthday, Nyamekye Nanny! 🎉",
     page_icon="🎂",
     layout="centered"
 )
 
 # 2. Header & Confetti Animation
 st.balloons()
-st.title("🎂 Happy Birthday! 🎉")
-st.subheader("Wishing you an incredible day filled with love and joy!")
+st.title("🎂 Happy Birthday, Nyamekye Nanny! 🎉")
+st.subheader("Wishing you an incredible day filled with joy, love, and happiness!")
 
 # 3. Audio Player
-# Place your 'background_music.mp3' in the same folder, or use an online MP3 URL
 st.write("🎵 Press play for your birthday soundtrack:")
-st.audio("background_music.mp3", format="audio/mpeg", loop=True)
+st.audio("John_Legend_-_All_of_You_(mp3.pm).mp3", format="audio/mp3")
 
 st.divider()
 
-# 4. Photo Gallery / Image Display
-# Replace 'photo1.jpg' with a photo file in your directory or an online image URL
-try:
-    st.image("photo1.jpg", caption="Celebrating your special day!", use_container_width=True)
-except Exception:
-    st.info("📷 Place 'photo1.jpg' in your project directory to show your photo here.")
+# 4. Photo Display
+st.image("984f28c0-017b-4202-9536-3ee2f80df923.jpg", caption="Celebrating Nyamekye Nanny! ❤️", use_container_width=True)
 
-st.divider()
-
-# 5. Interactive Secret Button & Message
-st.write("### A Special Note 💌")
-
-if st.button("🎁 Tap for your secret birthday message"):
-    st.snow()  # Additional celebratory visual effect
-    st.success(
-        "You mean the world to me! I hope today brings you as much happiness "
-        "and smiles as you bring to everyone around you. Enjoy your day!"
-    )
+# 5. Personal Message
+st.write("Hope your special day brings you all the blessings, laughter, and pure happiness in the world! 🥳✨")
+st.write("I love you Nyamekye Nanny❤️💕😩")
