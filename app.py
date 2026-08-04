@@ -19,7 +19,7 @@ st.audio("John_Legend_-_All_of_You_(mp3.pm).mp3", format="audio/mp3")
 st.divider()
 
 # 4. Photo Display
-st.image("984f28c0-017b-4202-9536-3ee2f80df923.jpg", caption="Celebrating Nyamekye Nanny! ❤️", use_container_width=True)
+st.image("5f083b01-4cd5-4f6b-905c-d5f70870e864.jpeg", caption="Celebrating Nyamekye Nanny! ❤️", use_container_width=True)
 
 # 5. Personal Message
 st.write("Hope your special day brings you all the blessings, laughter, and pure happiness in the world! 🥳✨")
